@@ -1,0 +1,11 @@
+requests>=2.31.0
+pandas>=2.0.0
+numpy>=1.24.0
+python-dotenv>=1.0.0
+matplotlib>=3.7.0
+dash>=2.17.0
+plotly>=5.17.0
+geopandas>=0.14.0
+folium>=0.15.0
+netcdf4>=1.6.0
+xarray>=2023.11.0
